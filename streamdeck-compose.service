@@ -1,0 +1,10 @@
+[Unit]
+Description=Stream Deck Mini: Docker-Compose-Projekte per Tastendruck
+
+[Service]
+ExecStart=/usr/bin/node %h/projects/StreamDeckMini/index.js
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target

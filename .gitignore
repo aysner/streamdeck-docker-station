@@ -1,0 +1,42 @@
+# Abhängigkeiten (npm install / npm ci)
+node_modules/
+
+# Eigene Einstellungen: Tastenbelegung mit lokalen Projektpfaden. Vorlage: config.example.json. Ohne config.json
+# startet die App mit Standardwerten und legt sie beim ersten Belegen an (siehe README).
+config.json
+config.json.tmp
+
+# Plugins (zusätzliche Bildschirmschoner) werden separat dazugelegt, nicht im Repository verwaltet.
+# Fehlt der Ordner, läuft die App ohne sie.
+plugins/
+
+# Persönliches Startskript (setzt eine Claude-Code-Sitzung fort)
+run.sh
+
+# Geheimnisse und Umgebungsvariablen
+.env
+.env.*
+
+# Python (art/*/build.py)
+__pycache__/
+*.pyc
+.venv/
+
+# Vorschauen und Test-Schnappschüsse
+*.raw
+preview*.png
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editoren und Betriebssystem
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Lokale Claude-Code-Einstellungen
+.claude/settings.local.json

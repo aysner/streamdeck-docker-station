@@ -1,0 +1,31 @@
+{
+  "brightness": 70,
+  "lockedBrightness": 30,
+  "lockedOffMinutes": 60,
+  "onExit": "goodbye",
+  "freeKeyCat": true,
+  "pollSeconds": 5,
+  "screensaver": {
+    "afterSeconds": 300,
+    "effect": "random",
+    "rotateSeconds": 10,
+    "disabled": [],
+    "brightness": 30,
+    "fps": 20,
+    "catCalm": 2
+  },
+  "keys": {
+    "1": {
+      "path": "~/projects/mein-projekt",
+      "name": "Mein Projekt"
+    },
+    "2": {
+      "path": "~/projects/anderes-projekt",
+      "name": "Dev",
+      "files": [
+        "infra/compose/docker-compose.dev.yml"
+      ],
+      "envFile": ".env"
+    }
+  }
+}

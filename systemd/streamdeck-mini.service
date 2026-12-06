@@ -1,0 +1,22 @@
+# Startet den Stream-Deck-Dienst automatisch mit der grafischen Sitzung (KDE Plasma) und beendet ihn beim Abmelden.
+# Als Benutzerdienst hat er alles, was er braucht: das Stream Deck (udev-Regel mit uaccess),
+# die Sitzungs-D-Bus für die Bildschirmsperre und Docker (Gruppe docker).
+#
+# Einrichten:  systemctl --user link ~/projects/StreamDeckMini/systemd/streamdeck-mini.service
+#              systemctl --user enable --now streamdeck-mini.service
+# Log:         journalctl --user -u streamdeck-mini -f
+# Neu starten: systemctl --user restart streamdeck-mini   (z. B. nach einem Update; config.json braucht das nicht)
+# Entfernen:   systemctl --user disable --now streamdeck-mini.service
+[Unit]
+Description=Stream Deck Mini → Docker Compose
+PartOf=graphical-session.target
+After=graphical-session.target
+
+[Service]
+WorkingDirectory=%h/projects/StreamDeckMini
+ExecStart=/usr/bin/node %h/projects/StreamDeckMini/index.js
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=graphical-session.target

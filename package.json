@@ -1,0 +1,15 @@
+{
+  "name": "streamdeck-compose",
+  "version": "1.0.0",
+  "description": "Docker-Compose-Projekte per Stream Deck Mini starten und stoppen",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "private": true,
+  "dependencies": {
+    "@elgato-stream-deck/node": "^7.9.0",
+    "@napi-rs/canvas": "^1.2.1"
+  }
+}
